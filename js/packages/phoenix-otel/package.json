@@ -67,6 +67,6 @@
   },
   "devDependencies": {
     "@types/node": "^24.9.1",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.9"
   }
 }
