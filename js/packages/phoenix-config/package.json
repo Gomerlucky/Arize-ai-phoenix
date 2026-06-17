@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.17.22",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": ">=18"
